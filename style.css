@@ -1,0 +1,50 @@
+body {
+  background-color: rgb(82, 6, 61);
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game {
+  width: 90vw;
+  max-width: 300px;
+  text-align: center;
+  color: white;
+}
+
+.title {
+  background-color: #f20;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.title span {
+  color: blue;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.square {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #f20;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.square:hover {
+  background: #000;
+}
